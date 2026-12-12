@@ -1,0 +1,6 @@
+{
+  "name": "GreenKisan",
+  "description": "Smart Agricultural Support and Organic Farming Advisory Platform with AI-powered plant image analysis, fertilizer recommendations, crop management, pest control, and pesticide safety.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
