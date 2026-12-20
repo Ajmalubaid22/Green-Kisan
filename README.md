@@ -145,6 +145,3 @@ Cloud Run automatically injects `PORT` (default `8080` in `Dockerfile`), builds 
 | `CORS_ORIGIN` | Backend | Optional | Comma-separated list of allowed frontend origins if hosting frontend separately. |
 | `APP_URL` | Backend | Optional | Public URL of the deployed web app. |
 | `VITE_API_BASE_URL` | Frontend | Optional | Leave empty when served from the same Express server; set to backend URL if deployed separately. |
-
-
-## 7. Testing the app
